@@ -1,0 +1,14 @@
+{
+  "name": "EPM Web Solutions",
+  "short_name": "EPM Web",
+  "description": "Premium mobile-first websites that help local businesses in Kenya get more customers.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F8FC",
+  "theme_color": "#2F6FED",
+  "lang": "en-KE",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
