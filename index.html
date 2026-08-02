@@ -302,7 +302,8 @@ header{
 }
 .mock-laptop .bar{height:22px;background:#161d2e;display:flex;align-items:center;gap:6px;padding:0 10px;}
 .mock-laptop .bar span{width:8px;height:8px;border-radius:50%;background:#3a4460;}
-.mock-screen{height:230px;background:linear-gradient(160deg,var(--blue) 0%, var(--blue-deep) 100%);position:relative;padding:20px;}
+.mock-screen{height:230px;position:relative;overflow:hidden;background:#0c1220;}
+.mock-screen img{width:100%;height:100%;object-fit:cover;object-position:top left;display:block;}
 .mock-screen .line{background:rgba(255,255,255,.85);border-radius:4px;height:9px;margin-bottom:9px;}
 .mock-screen .line.short{width:40%;}
 .mock-screen .line.med{width:65%;}
@@ -314,9 +315,9 @@ header{
   animation:float2 6s ease-in-out infinite;
 }
 .mock-phone .screen{
-  height:280px;border-radius:18px;background:linear-gradient(200deg,var(--blue-deep),var(--blue));
-  padding:14px;
+  height:280px;border-radius:18px;overflow:hidden;background:#0c1220;
 }
+.mock-phone .screen img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
 .mock-phone .screen .line{background:rgba(255,255,255,.85);height:6px;border-radius:3px;margin-bottom:7px;width:70%;}
 .mock-phone .screen .chip{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.18);margin-top:14px;}
 @keyframes float1{0%,100%{transform:perspective(1200px) rotateY(-6deg) rotateX(2deg) translateY(0);}50%{transform:perspective(1200px) rotateY(-6deg) rotateX(2deg) translateY(-10px);}}
@@ -353,8 +354,8 @@ header{
 }
 .project-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
 .project-visual{
-  position:relative;padding:44px 24px 30px;
-  display:flex;align-items:flex-end;justify-content:center;gap:18px;min-height:230px;
+  position:relative;padding:34px 26px;
+  display:flex;align-items:center;justify-content:center;gap:18px;min-height:250px;
   overflow:hidden;
 }
 .project-visual .pv-laptop{width:64%;border-radius:10px 10px 4px 4px;overflow:hidden;background:#0c1220;box-shadow:0 20px 40px -14px rgba(0,0,0,.35);border:5px solid #0c1220;position:relative;z-index:2;}
@@ -365,6 +366,73 @@ header{
 .pv-phone{width:70px;border-radius:14px;background:#0c1220;padding:5px;box-shadow:0 16px 30px -10px rgba(0,0,0,.4);position:relative;z-index:3;margin-bottom:-16px;}
 .pv-phone .screen{height:130px;border-radius:9px;padding:8px;}
 .pv-phone .screen .line{height:4px;background:rgba(255,255,255,.85);border-radius:2px;margin-bottom:5px;width:70%;}
+
+/* ===== REALISTIC SITE PREVIEW MOCKUPS ===== */
+.sp{width:100%;max-width:580px;}
+.sp-win{border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 30px 55px -20px rgba(11,47,107,.45);border:1px solid rgba(0,0,0,.06);}
+.sp-shot{display:block;width:100%;height:auto;}
+.sp-bar{height:30px;background:#eaedf3;display:flex;align-items:center;gap:6px;padding:0 12px;border-bottom:1px solid rgba(0,0,0,.05);}
+.sp-bar i{width:9px;height:9px;border-radius:50%;display:block;}
+.sp-bar .r{background:#ff5f57}.sp-bar .y{background:#febc2e}.sp-bar .g{background:#28c840}
+.sp-url{margin-left:8px;flex:1;height:17px;background:#fff;border-radius:20px;font-size:9px;color:#95a0b3;display:flex;align-items:center;gap:5px;padding:0 10px;border:1px solid rgba(0,0,0,.06);font-family:var(--font-body);overflow:hidden;white-space:nowrap;}
+.sp-url::before{content:"🔒";font-size:7px;}
+.sp-body{background:var(--acbg,#f3f6fc);padding:15px 16px 18px;}
+.sp-nav{display:flex;align-items:center;gap:8px;margin-bottom:15px;}
+.sp-logo{display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;color:var(--ac);font-family:var(--font-display);letter-spacing:-.01em;}
+.sp-logo b{width:17px;height:17px;border-radius:5px;background:var(--ac);color:#fff;display:flex;align-items:center;justify-content:center;font-size:8px;}
+.sp-links{display:flex;gap:9px;margin-left:auto;}
+.sp-links span{font-size:8px;color:#828c9f;font-weight:600;}
+.sp-navcta{font-size:8px;font-weight:700;background:var(--ac);color:#fff;padding:4px 9px;border-radius:20px;}
+.sp-hero{display:flex;gap:15px;align-items:center;}
+.sp-left{flex:1;min-width:0;}
+.sp-ey{font-size:7px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ac);margin-bottom:6px;}
+.sp-h{font-family:var(--font-display);font-weight:800;font-size:16px;line-height:1.1;color:#131a29;letter-spacing:-.02em;margin-bottom:7px;}
+.sp-h em{color:var(--ac);font-style:normal;}
+.sp-sub{font-size:8px;color:#7a8498;line-height:1.55;margin-bottom:11px;}
+.sp-cta{display:flex;gap:6px;align-items:center;}
+.sp-cta b{font-size:8px;font-weight:700;background:var(--ac);color:#fff;padding:6px 11px;border-radius:20px;}
+.sp-cta em{font-size:8px;font-weight:700;color:var(--ac);padding:6px 9px;border-radius:20px;border:1px solid var(--ac);font-style:normal;}
+.sp-art{width:43%;flex-shrink:0;}
+
+/* motif: booking card (clinic) */
+.sp-card{background:#fff;border-radius:9px;padding:9px;box-shadow:0 12px 22px -12px rgba(0,0,0,.25);}
+.sp-card .row{display:flex;justify-content:space-between;align-items:center;margin-bottom:7px;}
+.sp-card .tt{font-size:8px;font-weight:700;color:#131a29;}
+.sp-card .st{font-size:6.5px;color:#9aa3b4;background:var(--acbg);padding:2px 6px;border-radius:10px;font-weight:700;}
+.sp-slots{display:flex;gap:4px;margin-bottom:8px;}
+.sp-slots span{flex:1;text-align:center;font-size:6.5px;font-weight:700;padding:5px 0;border-radius:5px;background:var(--acbg);color:var(--ac);}
+.sp-slots span.on{background:var(--ac);color:#fff;}
+.sp-bookbtn{font-size:7.5px;font-weight:700;text-align:center;background:var(--ac);color:#fff;padding:6px;border-radius:6px;}
+
+/* motif: listings (real estate) */
+.sp-list{display:flex;flex-direction:column;gap:7px;}
+.sp-item{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 10px 18px -12px rgba(0,0,0,.25);}
+.sp-item .img{height:26px;background:linear-gradient(120deg,var(--ac),var(--ac2,#1a3020));}
+.sp-item .meta{padding:5px 7px;display:flex;justify-content:space-between;align-items:center;}
+.sp-item .meta small{font-size:6.5px;color:#7a8498;font-weight:600;}
+.sp-item .meta b{font-size:8px;color:var(--ac);font-weight:800;}
+
+/* motif: gallery (salon) */
+.sp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;}
+.sp-grid div{aspect-ratio:1;border-radius:6px;background:linear-gradient(135deg,var(--ac),var(--ac2,#a06b4a));opacity:.9;}
+.sp-grid div:nth-child(2){opacity:.7}.sp-grid div:nth-child(4){opacity:.75}.sp-grid div:nth-child(5){opacity:.95}.sp-grid div:nth-child(6){opacity:.65}
+
+/* motif: stat (athlete) */
+.sp-statbox{background:linear-gradient(150deg,var(--ac),var(--ac2,#a13c17));border-radius:10px;padding:12px;color:#fff;text-align:center;box-shadow:0 14px 24px -12px rgba(0,0,0,.35);}
+.sp-statbox .num{font-family:var(--font-display);font-weight:800;font-size:26px;line-height:1;letter-spacing:-.02em;}
+.sp-statbox .lbl{font-size:7px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;opacity:.9;margin-top:4px;}
+.sp-statbox .bar{height:4px;border-radius:3px;background:rgba(255,255,255,.35);margin-top:9px;}
+.sp-statbox .bar:last-child{width:70%;margin-top:5px;}
+
+/* motif: team (club) */
+.sp-team{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;}
+.sp-team .av{aspect-ratio:1;border-radius:50%;background:linear-gradient(135deg,var(--ac),var(--ac2,#0d4a41));display:flex;align-items:center;justify-content:center;color:#fff;font-size:7px;font-weight:800;}
+.sp-team .av:nth-child(even){opacity:.82}
+
+@media(max-width:600px){
+  .sp-art{width:46%;}
+  .sp-h{font-size:14px;}
+}
 .p-body{padding:26px 26px 28px;}
 .p-tag{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);margin-bottom:8px;}
 .p-body h3{font-size:22px;margin-bottom:10px;}
@@ -626,6 +694,50 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
 .ba-knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;color:var(--blue);font-size:18px;font-weight:800;z-index:6;}
 .ba-instructions{text-align:center;color:var(--slate);font-size:13px;margin-top:16px;}
 
+/* Before/After full-page mockups */
+.ba-pane{padding:0 !important;overflow:hidden;}
+.bapage{position:absolute;inset:0;display:flex;flex-direction:column;}
+.ba-badge{position:absolute;top:14px;z-index:8;margin:0 !important;}
+.ba-after .ba-badge{right:14px;left:auto;}
+.ba-before .ba-badge{left:14px;}
+
+/* ---- AFTER: unique dark editorial UI ---- */
+.bam{position:absolute;inset:0;background:radial-gradient(130% 130% at 100% 0%, #35244d 0%, #17101c 58%);color:#f3ecf7;overflow:hidden;font-family:var(--font-body);}
+.bam::before{content:"";position:absolute;width:70%;height:70%;right:-12%;top:-14%;background:radial-gradient(circle, rgba(217,164,65,.22), transparent 70%);pointer-events:none;}
+.bam::after{content:"";position:absolute;width:50%;height:60%;left:-14%;bottom:-16%;background:radial-gradient(circle, rgba(150,90,220,.18), transparent 70%);pointer-events:none;}
+.bam-topbar{position:relative;display:flex;align-items:center;justify-content:space-between;padding:14px 6% 0;z-index:3;}
+.bam-logo{font-family:var(--font-display);font-weight:800;font-size:clamp(11px,1.7vw,15px);display:flex;align-items:center;gap:7px;color:#fff;letter-spacing:-.01em;}
+.bam-logo b{width:clamp(18px,2.4vw,24px);height:clamp(18px,2.4vw,24px);border-radius:7px;background:#e0b45a;color:#17101c;display:flex;align-items:center;justify-content:center;font-size:clamp(8px,1.3vw,12px);}
+.bam-book{font-size:clamp(8px,1.2vw,12px);font-weight:800;color:#17101c;background:#e0b45a;padding:6px 15px;border-radius:100px;}
+.bam-side{position:absolute;left:clamp(6px,1vw,14px);top:50%;transform:translateY(-50%) rotate(-90deg);transform-origin:left center;font-size:clamp(6px,.95vw,9px);letter-spacing:.4em;color:#e0b45a;font-weight:700;text-transform:uppercase;white-space:nowrap;z-index:3;}
+.bam-main{position:absolute;left:9%;top:50%;transform:translateY(-50%);max-width:78%;z-index:3;}
+.bam-kicker{font-size:clamp(6.5px,1.05vw,11px);letter-spacing:.22em;text-transform:uppercase;color:#c6aee0;margin-bottom:clamp(8px,1.3vw,14px);}
+.bam-title{font-family:var(--font-display);font-weight:800;font-size:clamp(23px,5.4vw,56px);line-height:.95;letter-spacing:-.025em;color:#fff;margin-bottom:clamp(9px,1.5vw,16px);}
+.bam-title em{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-weight:500;color:#e7bd63;}
+.bam-sub{font-size:clamp(9px,1.4vw,14px);color:#cbbcd8;line-height:1.5;max-width:56%;margin-bottom:clamp(12px,2vw,22px);}
+.bam-cta{display:flex;gap:10px;align-items:center;flex-wrap:wrap;}
+.bam-cta b{font-size:clamp(9px,1.4vw,14px);font-weight:700;background:#25D366;color:#fff;padding:clamp(8px,1.3vw,13px) clamp(14px,2.2vw,24px);border-radius:100px;box-shadow:0 16px 30px -12px rgba(37,211,102,.65);}
+.bam-cta em{font-size:clamp(9px,1.4vw,14px);font-weight:700;color:#fff;font-style:normal;padding:clamp(8px,1.3vw,13px) clamp(12px,2vw,20px);border-radius:100px;border:1.5px solid rgba(255,255,255,.28);}
+.bam-float{position:absolute;right:6%;bottom:9%;background:rgba(255,255,255,.09);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-radius:14px;padding:clamp(8px,1.4vw,14px) clamp(11px,1.9vw,19px);text-align:right;z-index:3;}
+.bam-stars{color:#e7bd63;letter-spacing:2px;font-size:clamp(9px,1.5vw,15px);}
+.bam-fmeta{font-size:clamp(6.5px,1.05vw,11px);color:#e9def2;margin-top:3px;}
+.bam-fmeta b{color:#fff;font-weight:800;}
+
+/* ---- BEFORE: dated, ugly ---- */
+.bab{background:#dcdcdc;color:#111;font-family:"Times New Roman",Times,serif;}
+.bab-top{background:repeating-linear-gradient(90deg,#08a88a 0 18px,#0b7d68 18px 36px);padding:8px 10px;display:flex;align-items:center;justify-content:space-between;border-bottom:3px ridge #999;}
+.bab-brand{color:#ffe100;font-weight:700;font-size:clamp(12px,2.4vw,22px);text-shadow:1px 1px 0 #000;letter-spacing:.5px;}
+.bab-new{background:#e00;color:#fff;font-size:clamp(7px,1.1vw,11px);font-weight:700;padding:2px 6px;border:1px outset #f88;transform:rotate(-6deg);}
+.bab-nav{background:#000080;padding:4px 8px;display:flex;gap:8px;flex-wrap:wrap;}
+.bab-nav a{color:#3af;font-size:clamp(8px,1.3vw,13px);text-decoration:underline;}
+.bab-body{flex:1;padding:clamp(10px,2vw,22px) clamp(10px,2.5vw,26px);display:flex;flex-direction:column;align-items:center;text-align:center;background:#e9e6da;}
+.bab-welcome{color:#c00;font-weight:700;font-size:clamp(15px,3.4vw,34px);text-decoration:underline;margin-bottom:6px;text-shadow:1px 1px 0 #fff;}
+.bab-marq{color:#009;font-size:clamp(8px,1.3vw,13px);font-style:italic;margin-bottom:clamp(8px,1.5vw,14px);}
+.bab-uc{font-size:clamp(9px,1.5vw,15px);color:#a60;font-weight:700;margin-bottom:clamp(8px,1.5vw,14px);}
+.bab-txt{font-size:clamp(8px,1.3vw,13px);color:#333;line-height:1.4;max-width:80%;margin-bottom:clamp(8px,1.5vw,14px);}
+.bab-btn{background:linear-gradient(#f4f4f4,#bcbcbc);border:2px outset #eee;padding:4px 14px;font-size:clamp(9px,1.4vw,14px);font-weight:700;color:#004;margin-bottom:clamp(8px,1.5vw,14px);font-family:Arial,sans-serif;}
+.bab-counter{background:#000;color:#0f0;font-family:"Courier New",monospace;font-size:clamp(8px,1.2vw,12px);padding:3px 8px;border:2px inset #666;letter-spacing:2px;}
+
 /* FORM validation feedback */
 .field-error{border-color:#e05656 !important;}
 .form-note{font-size:13px;margin-top:12px;font-weight:600;min-height:18px;}
@@ -711,7 +823,6 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
         <a href="#work" class="btn btn-primary">View Our Work</a>
         <a href="#quote-builder" class="btn btn-ghost">Build an Instant Quote</a>
       </div>
-      <div class="scarcity"><span class="pulse"></span> Taking on a limited number of new projects this month</div>
       <div class="badges">
         <span class="badge"><span class="dot">✓</span> Mobile First</span>
         <span class="badge"><span class="dot">✓</span> SEO Optimized</span>
@@ -725,16 +836,12 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
       <div class="mock-laptop">
         <div class="bar"><span></span><span></span><span></span></div>
         <div class="mock-screen">
-          <div class="line short"></div>
-          <div class="line med"></div>
-          <div class="card-sm"></div>
+          <img src="hero-laptop.jpg" alt="">
         </div>
       </div>
       <div class="mock-phone">
         <div class="screen">
-          <div class="line"></div>
-          <div class="line" style="width:50%"></div>
-          <div class="chip"></div>
+          <img src="hero-phone.jpg" alt="">
         </div>
       </div>
     </div>
@@ -800,16 +907,10 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
     <!-- Project 2: Physiotherapy -->
     <div class="project-card reveal">
       <div class="project-visual" style="background:linear-gradient(135deg,#e3ecfb,#eef4ff);">
-        <div class="pv-laptop">
-          <div class="bar"><span></span><span></span><span></span></div>
-          <div class="pv-screen" style="background:linear-gradient(160deg,#2f6fed,#123f9e);">
-            <div class="line" style="width:50%"></div><div class="line" style="width:65%"></div>
-            <div class="line" style="width:40%;margin-top:14px;"></div><div class="line" style="width:60%"></div>
-          </div>
-        </div>
-        <div class="pv-phone">
-          <div class="screen" style="background:linear-gradient(200deg,#123f9e,#2f6fed);">
-            <div class="line"></div><div class="line" style="width:60%"></div>
+        <div class="sp">
+          <div class="sp-win">
+            <div class="sp-bar"><i class="r"></i><i class="y"></i><i class="g"></i><div class="sp-url">neotrinitytherapycentre.com</div></div>
+            <img class="sp-shot" src="work-neotrinity.jpg" alt="Neo Trinity Therapy Centre website built by EPM Web Solutions" loading="lazy" width="1000" height="477">
           </div>
         </div>
       </div>
@@ -829,16 +930,10 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
     <!-- Project 3: Real Estate -->
     <div class="project-card reveal">
       <div class="project-visual" style="background:linear-gradient(135deg,#dbe6d9,#eef3ea);">
-        <div class="pv-laptop">
-          <div class="bar"><span></span><span></span><span></span></div>
-          <div class="pv-screen" style="background:linear-gradient(160deg,#2f5233,#1a3020);">
-            <div class="line" style="width:55%"></div><div class="line" style="width:35%"></div>
-            <div class="line" style="width:65%;margin-top:14px;"></div><div class="line" style="width:45%"></div>
-          </div>
-        </div>
-        <div class="pv-phone">
-          <div class="screen" style="background:linear-gradient(200deg,#1a3020,#2f5233);">
-            <div class="line"></div><div class="line" style="width:55%"></div>
+        <div class="sp">
+          <div class="sp-win">
+            <div class="sp-bar"><i class="r"></i><i class="y"></i><i class="g"></i><div class="sp-url">investmentsinkenya.com</div></div>
+            <img class="sp-shot" src="work-investments.jpg" alt="InvestmentsInKenya land marketplace website built by EPM Web Solutions" loading="lazy" width="1000" height="477">
           </div>
         </div>
       </div>
@@ -858,16 +953,10 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
     <!-- Project 4: Salon -->
     <div class="project-card reveal">
       <div class="project-visual" style="background:linear-gradient(135deg,#f3e6da,#fbf0e5);">
-        <div class="pv-laptop">
-          <div class="bar"><span></span><span></span><span></span></div>
-          <div class="pv-screen" style="background:linear-gradient(160deg,#d8a47f,#a06b4a);">
-            <div class="line" style="width:60%"></div><div class="line" style="width:40%"></div>
-            <div class="line" style="width:50%;margin-top:14px;"></div><div class="line" style="width:70%"></div>
-          </div>
-        </div>
-        <div class="pv-phone">
-          <div class="screen" style="background:linear-gradient(200deg,#a06b4a,#d8a47f);">
-            <div class="line"></div><div class="line" style="width:45%"></div>
+        <div class="sp">
+          <div class="sp-win">
+            <div class="sp-bar"><i class="r"></i><i class="y"></i><i class="g"></i><div class="sp-url">rachenesalonspabarber.com</div></div>
+            <img class="sp-shot" src="work-rachene.jpg" alt="Rachene Salon, Spa & Barber website built by EPM Web Solutions" loading="lazy" width="1000" height="477">
           </div>
         </div>
       </div>
@@ -887,16 +976,10 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
     <!-- Project 5: Personal / Athlete Portfolio -->
     <div class="project-card reveal">
       <div class="project-visual" style="background:linear-gradient(135deg,#fdeee0,#fff5ec);">
-        <div class="pv-laptop">
-          <div class="bar"><span></span><span></span><span></span></div>
-          <div class="pv-screen" style="background:linear-gradient(160deg,#e0632f,#a13c17);">
-            <div class="line" style="width:45%"></div><div class="line" style="width:65%"></div>
-            <div class="line" style="width:35%;margin-top:14px;"></div><div class="line" style="width:55%"></div>
-          </div>
-        </div>
-        <div class="pv-phone">
-          <div class="screen" style="background:linear-gradient(200deg,#a13c17,#e0632f);">
-            <div class="line"></div><div class="line" style="width:60%"></div>
+        <div class="sp">
+          <div class="sp-win">
+            <div class="sp-bar"><i class="r"></i><i class="y"></i><i class="g"></i><div class="sp-url">levonspencer.com</div></div>
+            <img class="sp-shot" src="work-levon.jpg" alt="Levon Spencer footballer portfolio website built by EPM Web Solutions" loading="lazy" width="1000" height="477">
           </div>
         </div>
       </div>
@@ -916,16 +999,10 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
     <!-- Project 6: School club -->
     <div class="project-card reveal">
       <div class="project-visual" style="background:linear-gradient(135deg,#dcebe9,#e9f3f1);">
-        <div class="pv-laptop">
-          <div class="bar"><span></span><span></span><span></span></div>
-          <div class="pv-screen" style="background:linear-gradient(160deg,#1f7a6c,#0d4a41);">
-            <div class="line" style="width:50%"></div><div class="line" style="width:70%"></div>
-            <div class="line" style="width:40%;margin-top:14px;"></div><div class="line" style="width:60%"></div>
-          </div>
-        </div>
-        <div class="pv-phone">
-          <div class="screen" style="background:linear-gradient(200deg,#0d4a41,#1f7a6c);">
-            <div class="line"></div><div class="line" style="width:50%"></div>
+        <div class="sp">
+          <div class="sp-win">
+            <div class="sp-bar"><i class="r"></i><i class="y"></i><i class="g"></i><div class="sp-url">jkuatrehabinnovators.org</div></div>
+            <img class="sp-shot" src="work-jric.jpg" alt="JKUAT Rehab Innovation Club website built by EPM Web Solutions" loading="lazy" width="1000" height="477">
           </div>
         </div>
       </div>
@@ -958,20 +1035,44 @@ footer{background:var(--ink);color:#c9d1e3;padding:60px 0 26px;margin-top:40px;}
         <!-- AFTER (full, underneath) -->
         <div class="ba-pane ba-after">
           <span class="ba-badge">After · EPM</span>
-          <div class="ba-title">Book Your Appointment in Seconds</div>
-          <div class="ba-row" style="width:70%"></div>
-          <div class="ba-row" style="width:55%"></div>
-          <div class="ba-row" style="width:62%"></div>
-          <div class="ba-fakebtn">Book on WhatsApp →</div>
+          <div class="bapage bam">
+            <div class="bam-topbar">
+              <span class="bam-logo"><b>BB</b>Bloom Beauty Bar</span>
+              <span class="bam-book">Book Now →</span>
+            </div>
+            <div class="bam-side">Salon · Spa · Barber</div>
+            <div class="bam-main">
+              <div class="bam-kicker">Nairobi · Est. 2024</div>
+              <div class="bam-title">Look Good.<br><em>Feel Unreal.</em></div>
+              <div class="bam-sub">Hair, nails and spa, booked in seconds, straight from your phone.</div>
+              <div class="bam-cta"><b>💬 Book Your Chair</b><em>View Services</em></div>
+            </div>
+            <div class="bam-float">
+              <div class="bam-stars">★★★★★</div>
+              <div class="bam-fmeta"><b>4.9</b> · 200+ booked this month</div>
+            </div>
+          </div>
         </div>
         <!-- BEFORE (clipped on top) -->
         <div class="ba-pane ba-before" id="baBefore">
           <span class="ba-badge">Before</span>
-          <div class="ba-title">Welcome To Our Website!!!</div>
-          <div class="ba-row" style="width:90%"></div>
-          <div class="ba-row" style="width:83%"></div>
-          <div class="ba-row" style="width:88%"></div>
-          <div class="ba-fakebtn">Call us maybe</div>
+          <div class="bapage bab">
+            <div class="bab-top">
+              <span class="bab-brand">✦ BLOOM BEAUTY BAR ✦</span>
+              <span class="bab-new">★NEW★</span>
+            </div>
+            <div class="bab-nav">
+              <a href="#">Home</a><a href="#">About Us</a><a href="#">Services</a><a href="#">Contact Us</a><a href="#">Guestbook</a>
+            </div>
+            <div class="bab-body">
+              <div class="bab-welcome">Welcome To Our Website!!!</div>
+              <div class="bab-marq">◄ Thank you for visiting our homepage ►</div>
+              <div class="bab-uc">🚧 This Site Is Under Construction 🚧</div>
+              <div class="bab-txt">We are a salon. We do hair and nails and stuff. Please call us to book because we do not have online booking. Best viewed in 1024x768.</div>
+              <div class="bab-btn">CLICK HERE</div>
+              <div class="bab-counter">VISITORS: 00012</div>
+            </div>
+          </div>
         </div>
         <div class="ba-handle" id="baHandle"><div class="ba-knob">⇆</div></div>
       </div>
